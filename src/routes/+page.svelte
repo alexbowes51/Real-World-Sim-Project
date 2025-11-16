@@ -1,2 +1,4 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<h1>Welcome to Solo Real-World-Sim Project </h1>
+<p>My name is alex bowes and i'm developing a Breathing exerice module for a website / app.</p>
+<a href = "/meditation"> Meditation </a>
+
